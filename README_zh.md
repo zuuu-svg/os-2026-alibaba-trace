@@ -184,4 +184,4 @@ jupyter notebook explore_week3.ipynb       # 機器間不平衡分析、區間�
 | 張澤宇 (1140309 / `zuuu-svg`) | 建立與維護 GitHub Repository、`.gitignore`；**Week 1** 資料初探與全叢集趨勢圖（`explore_week1.ipynb`、`week1_cluster_trend.png`）、滑動視窗尖峰與品質查核及 **Week 4** 英文主報告網站建置（`index.html`、`assets/style.css`） |
 | 游峻愷 (1140460 / `yu_chun_kai`) | OS 排程與 trace 文獻回顧、基準指標查詢、英文網站資料同步、跨章節數值驗證與團隊貢獻更新（`index.html`） |
 | `rgttirpaz` / `victorsty` | Git 提交紀錄協力貢獻：`week1_quality_check.py`、Week 1 品質與尖峰圖表、雙語 README 初版架構，以及 Week 2 尖峰資源分布（`explore_week2.ipynb`、`week2_peak_resource_dist.png`） |
-
+|陳竑甫 (1140452/`PaulChen96`)|執行資料品質查核（`week1_quality_check.py`）與尖峰圖表模擬執行驗證|
