@@ -186,3 +186,4 @@ Across the whole trace, the gap "memory utilization − CPU utilization" has a m
 | 張澤宇 (1140309 / `zuuu-svg`) | Repository setup & `.gitignore`; **Week 1** initial exploration and 12-hour trend (`explore_week1.ipynb`, `week1_cluster_trend.png`), sliding-window peak verification, and **Week 4** main English GitHub Pages report (`index.html`, `assets/style.css`) |
 | 游峻愷 (1140460 / `yu_chun_kai`) | OS scheduling and trace literature review, benchmark metric lookup, webpage data synchronization, and cross-section numerical verification (`index.html`) |
 | `rgttirpaz` / `victorsty` | Additional Git commit contributors: `week1_quality_check.py`, Week 1 quality/peak charts & initial bilingual READMEs, and Week 2 peak-window bimodal distribution (`explore_week2.ipynb`, `week2_peak_resource_dist.png`) |
+| 陳竑甫 (1140452/`PaulChen96`)|**Week 1** execution and verification of data quality checks (`week1_quality_check.py`) and peak-window chart simulations|
